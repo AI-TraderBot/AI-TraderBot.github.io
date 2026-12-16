@@ -1,2 +1,1 @@
-# AdMob authorized sellers. One line per publisher ID, e.g.:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-2324920625968533, DIRECT, f08c47fec0942fa0
